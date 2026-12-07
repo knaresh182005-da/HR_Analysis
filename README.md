@@ -8,7 +8,7 @@ Microsoft Power BI<br>
 
 Power BI Desktop<br>
 
-##Visualizations Used <br>
+## Visualizations Used <br>
 Pie Chart<br>
 Donut Chart<br>
 Treemap<br>
@@ -25,5 +25,5 @@ Slicer<br>
 
 ![Salary Analysis](Screenshot%202026-12-07%20201607.png)
 
-Conclusion<br>
+## Conclusion<br>
 This project helped me learn how to create interactive dashboards and analyze HR data using Power BI.
