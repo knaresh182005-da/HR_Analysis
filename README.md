@@ -2,21 +2,21 @@
 Developed an interactive HR Analysis Dashboard using Power BI to analyze employee data, monitor workforce distribution, understand employee demographics, and generate meaningful insights to support HR decision-making.
 
 
-## Tools Used.<br>
+## Tools Used<br>
 
 Microsoft Power BI<br>
 
-Power BI Desktop.<br>
+Power BI Desktop<br>
 
-##Visualizations Used
-Pie Chart
-Donut Chart
-Treemap
-Card Visual
-Waterfall Chart
-Clustered Column Chart
-Decomposition Tree
-Slicer
+##Visualizations Used <br>
+Pie Chart<br>
+Donut Chart<br>
+Treemap<br>
+Card Visual<br>
+Waterfall Chart<br>
+Clustered Column Chart<br>
+Decomposition Tree<br>
+Slicer<br>
 
 
 ## Dashboard Screenshots
@@ -25,5 +25,5 @@ Slicer
 
 ![Salary Analysis](Screenshot%202026-12-07%20201607.png)
 
-Conclusion
+Conclusion<br>
 This project helped me learn how to create interactive dashboards and analyze HR data using Power BI.
