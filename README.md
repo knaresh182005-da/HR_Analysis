@@ -2,10 +2,11 @@
 Developed an interactive HR Analysis Dashboard using Power BI to analyze employee data, monitor workforce distribution, understand employee demographics, and generate meaningful insights to support HR decision-making.
 
 
-## Tools Used.
+## Tools Used.<br>
 
-Microsoft Power BI.
-Power BI Desktop.
+Microsoft Power BI<br>
+
+Power BI Desktop.<br>
 
 ##Visualizations Used
 Pie Chart
